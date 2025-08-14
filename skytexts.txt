@@ -1,0 +1,61 @@
+World names (max 17 chars each):
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+the blue planet
+into the sun
+satellite
+misty
+red heat
+over the base
+crab nebula
+earth
+asteroid belt
+
+...in Xmas Version:
+~~~~~~~~~~~~~~~~~~~
+snowbound
+xmas terrain
+under the ice
+the eve
+
+Credits:
+~~~~~~~~
+Code:
+Graphics:
+Music:
+Also thanks to:
+
+Main menu:
+~~~~~~~~~~
+Start!
+Controls
+Help
+
+Texts in help screen:
+~~~~~~~~~~~~~~~~~~~~~
+boost
+sticky
+slippery
+burning
+supplies
+Press P to pause during the game
+Press Esc to exit menu
+
+Error messages:
+~~~~~~~~~~~~~~~
+Not enough memory
+This game requires EGA or VGA graphics adapter
+Unable to load data files
+
+Dashboard texts (should be brief):
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+grav-o-meter
+jump-o-master
+  idle
+  in use
+fuel
+
+Miscellaneous:
+~~~~~~~~~~~~~~
+Road Completed
+The End
+

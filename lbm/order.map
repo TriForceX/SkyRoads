@@ -1,0 +1,247 @@
+Stack Allocation = 2048 bytes
+
+ Start  Stop   Length Name                   Class
+ 00000H 01C02H 01C03H _TEXT                  CODE
+ 01C03H 01C36H 00034H _NULL                  BEGDATA
+ 01C38H 01C57H 00020H _DATA                  DATA
+ 01C58H 01C91H 0003AH CONST                  CONST
+ 01C92H 02C92H 01001H _BSS                   BSS
+ 02C94H 03FF1H 0135EH c_common               BSS
+ 04000H 047FFH 00800H STACK                  STACK
+
+ Origin   Group
+ 01C0:0   DGROUP
+
+  Address         Publics by Name
+
+ 0000:0C2F       _align_colors
+ 0000:1976       _beep
+ 01C0:10A0       _buf_sum
+ 01C0:1098       _byt
+ 0000:19E7       _c0
+ 01C0:109A       _cache_beg
+ 01C0:109C       _cache_end
+ 01C0:109E       _cache_ptr
+ 0000:15E7       _call_dos_ax
+ 0000:1100       _change_bright
+ 0000:1532       _check_sum
+ 01C0:1BAC       _colors_used
+ 0000:04F1       _col_dif
+ 0000:0F88       _col_empty
+ 0000:094C       _convert_buf
+ 0000:0A48       _convert_to_ega
+ 0000:12B6       _cur_file_pos
+ 0000:12C7       _cur_rd_pos
+ 0000:12D8       _cur_wr_pos
+ 01C0:0054       _dosver
+ 0000:0E47       _draw_picture
+ 01C0:0092       _edata
+ 01C0:13A8       _egacol
+ 01C0:0038       _egapal
+ 0000:053D       _ega_col_dif
+ 01C0:10A8       _ega_palette
+ 01C0:2400       _end
+ 0000:1565       _extr_lzss
+ 01C0:1094       _file
+ 0000:14F8       _flush_input
+ 0000:1508       _flush_output
+ 01C0:18AC       _freq
+ 01C0:15AC       _freq1
+ 0000:16A8       _f_memcmp
+ 0000:192A       _f_memcpy
+ 0000:18DC       _f_xread
+ 0000:116A       _get_byt
+ 0000:02E4       _get_ega_palette
+ 0000:1264       _init_bit_i
+ 0000:1234       _init_bit_io
+ 0000:128E       _init_bit_o
+ 0000:0112       _load_lbm
+ 0000:0010       _main
+ 0000:0788       _make_freq
+ 01C0:1CEE       _max_max_dif
+ 0000:16F3       _memcmp
+ 0000:16CF       _memcpy
+ 0000:1719       _memset
+ 0000:1600       _norm_sys_err
+ 01C0:0003       _not186txt
+ 01C0:1096       _nr
+ 01C0:22F0       _out
+ 01C0:1CF0       _palette
+ 01C0:15A8       _Picture
+ 0000:0FDE       _picture_size
+ 01C0:0056       _psp
+ 0000:151B       _raw_check_sum
+ 0000:1304       _rd_bit
+ 0000:1358       _rd_bits
+ 0000:1194       _rd_bit_buf
+ 0000:12E9       _rd_byte
+ 0000:1414       _rd_mem
+ 0000:149E       _rd_name
+ 0000:13F5       _rd_word
+ 0000:0EF4       _reduce_colors
+ 01C0:22F2       _remap
+ 01C0:17AC       _remap1
+ 01C0:1AAC       _remap2
+ 0000:0763       _remap_colors
+ 0000:0D33       _save_palette
+ 0000:0D8F       _save_picture
+ 0000:1181       _set_byt
+ 0000:1B4A       _set_color_regs
+ 0000:1546       _smp_check_sum
+ 0000:172D       _strcpy
+ 0000:1203       _stream_check_sum
+ 01C0:10A5       _SysErr
+ 0000:1615       _sys_err
+ 0000:07F7       _test_dif
+ 01C0:1092       _Tmpend
+ 01C0:0092       _Tmpheap
+ 0000:1848       _ultos
+ 0000:1920       _video_mode
+ 0000:133A       _wr_bit
+ 0000:13C2       _wr_bits
+ 0000:11E7       _wr_bit_buf
+ 0000:12F2       _wr_byte
+ 0000:145F       _wr_mem
+ 0000:14C4       _wr_name
+ 0000:1402       _wr_word
+ 0000:1B19       _xalloc
+ 0000:1625       _xclose
+ 0000:1636       _xcreate
+ 0000:18C6       _xfgetch
+ 0000:190A       _xgetch
+ 0000:1643       _xopenr
+ 0000:18F3       _xputch
+ 0000:164E       _xputs
+ 0000:1B03       _xputul
+ 0000:188E       _xread
+ 0000:1B92       _xrwl
+ 0000:1662       _xseek
+ 0000:19A9       _xwrite
+ 0000:168D       _xwritel
+ 0000:0BEC       _zap_ega
+ 01C0:1BAE       _zero_line
+ 0000:9876  Abs  __acrtused
+ 0000:9877  Abs  __aDBused
+ 0000:1746       __aNlmul
+ 0000:177A       __aNuldiv
+ 0000:1746       __aNulmul
+ 0000:17DC       __aNulrem
+ 0000:1AFF       __c0_exit
+
+  Address         Publics by Value
+
+ 0000:0010       _main
+ 0000:0112       _load_lbm
+ 0000:02E4       _get_ega_palette
+ 0000:04F1       _col_dif
+ 0000:053D       _ega_col_dif
+ 0000:0763       _remap_colors
+ 0000:0788       _make_freq
+ 0000:07F7       _test_dif
+ 0000:094C       _convert_buf
+ 0000:0A48       _convert_to_ega
+ 0000:0BEC       _zap_ega
+ 0000:0C2F       _align_colors
+ 0000:0D33       _save_palette
+ 0000:0D8F       _save_picture
+ 0000:0E47       _draw_picture
+ 0000:0EF4       _reduce_colors
+ 0000:0F88       _col_empty
+ 0000:0FDE       _picture_size
+ 0000:1100       _change_bright
+ 0000:116A       _get_byt
+ 0000:1181       _set_byt
+ 0000:1194       _rd_bit_buf
+ 0000:11E7       _wr_bit_buf
+ 0000:1203       _stream_check_sum
+ 0000:1234       _init_bit_io
+ 0000:1264       _init_bit_i
+ 0000:128E       _init_bit_o
+ 0000:12B6       _cur_file_pos
+ 0000:12C7       _cur_rd_pos
+ 0000:12D8       _cur_wr_pos
+ 0000:12E9       _rd_byte
+ 0000:12F2       _wr_byte
+ 0000:1304       _rd_bit
+ 0000:133A       _wr_bit
+ 0000:1358       _rd_bits
+ 0000:13C2       _wr_bits
+ 0000:13F5       _rd_word
+ 0000:1402       _wr_word
+ 0000:1414       _rd_mem
+ 0000:145F       _wr_mem
+ 0000:149E       _rd_name
+ 0000:14C4       _wr_name
+ 0000:14F8       _flush_input
+ 0000:1508       _flush_output
+ 0000:151B       _raw_check_sum
+ 0000:1532       _check_sum
+ 0000:1546       _smp_check_sum
+ 0000:1565       _extr_lzss
+ 0000:15E7       _call_dos_ax
+ 0000:1600       _norm_sys_err
+ 0000:1615       _sys_err
+ 0000:1625       _xclose
+ 0000:1636       _xcreate
+ 0000:1643       _xopenr
+ 0000:164E       _xputs
+ 0000:1662       _xseek
+ 0000:168D       _xwritel
+ 0000:16A8       _f_memcmp
+ 0000:16CF       _memcpy
+ 0000:16F3       _memcmp
+ 0000:1719       _memset
+ 0000:172D       _strcpy
+ 0000:1746       __aNulmul
+ 0000:1746       __aNlmul
+ 0000:177A       __aNuldiv
+ 0000:17DC       __aNulrem
+ 0000:1848       _ultos
+ 0000:188E       _xread
+ 0000:18C6       _xfgetch
+ 0000:18DC       _f_xread
+ 0000:18F3       _xputch
+ 0000:190A       _xgetch
+ 0000:1920       _video_mode
+ 0000:192A       _f_memcpy
+ 0000:1976       _beep
+ 0000:19A9       _xwrite
+ 0000:19E7       _c0
+ 0000:1AFF       __c0_exit
+ 0000:1B03       _xputul
+ 0000:1B19       _xalloc
+ 0000:1B4A       _set_color_regs
+ 0000:1B92       _xrwl
+ 01C0:0003       _not186txt
+ 01C0:0038       _egapal
+ 01C0:0054       _dosver
+ 01C0:0056       _psp
+ 01C0:0092       _Tmpheap
+ 01C0:0092       _edata
+ 01C0:1092       _Tmpend
+ 01C0:1094       _file
+ 01C0:1096       _nr
+ 01C0:1098       _byt
+ 01C0:109A       _cache_beg
+ 01C0:109C       _cache_end
+ 01C0:109E       _cache_ptr
+ 01C0:10A0       _buf_sum
+ 01C0:10A5       _SysErr
+ 01C0:10A8       _ega_palette
+ 01C0:13A8       _egacol
+ 01C0:15A8       _Picture
+ 01C0:15AC       _freq1
+ 01C0:17AC       _remap1
+ 01C0:18AC       _freq
+ 01C0:1AAC       _remap2
+ 01C0:1BAC       _colors_used
+ 01C0:1BAE       _zero_line
+ 01C0:1CEE       _max_max_dif
+ 01C0:1CF0       _palette
+ 01C0:22F0       _out
+ 01C0:22F2       _remap
+ 01C0:2400       _end
+ 0000:9876  Abs  __acrtused
+ 0000:9877  Abs  __aDBused
+
+Program entry point at 0000:19E7

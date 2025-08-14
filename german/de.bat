@@ -1,0 +1,11 @@
+del world*.lzs
+del gomenu.lzs
+del dashbrd.lzs
+del anim.lzs
+del cars.lzs
+del muzax.lzs
+del roads.lzs
+del trekdat.lzs
+del *.snd
+del *.dat
+del *.rec

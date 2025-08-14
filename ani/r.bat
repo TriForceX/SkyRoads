@@ -1,0 +1,1 @@
+reduce c:\a\intro.dat c:\pic\logocar1.lbm c:\pic\logocar2.lbm c:\pic\logocar3.lbm 100 3 anim.dat

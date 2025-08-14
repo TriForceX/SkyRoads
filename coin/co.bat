@@ -1,0 +1,10 @@
+copy ..\world*.lzs
+copy ..\anim.lzs
+copy ..\cars.lzs
+copy ..\intro.lzs
+copy ..\muzax.lzs
+copy ..\roads.lzs
+copy ..\trekdat.lzs
+copy ..\*.snd
+copy ..\*.dat
+copy ..\*.rec

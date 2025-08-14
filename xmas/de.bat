@@ -1,0 +1,9 @@
+del dashbrd.lzs
+del anim.lzs
+del cars.lzs
+del roads.lzs
+del trekdat.lzs
+del *.snd
+del *.dat
+del *.rec
+del setmenu.lzs

@@ -1,0 +1,84 @@
+Hello there!
+
+Here are the backdrops for xmas roads. I had some 
+that were better suited that were lost in the system
+crash. These I think will do though. Stuff them in as
+you think they might best fit. I have all of these and
+more in 768 * 1024 if we want to use any for stel x.
+These pictures are owned by a third party but we have
+full authority to use them for the game.
+The "TREK" title is in trek.tif.
+Here are the changes needed.
+
+1 One set of skyroads and xmas roads needs the following:
+
+cosmetic:
+
+remove "distributed by" under Creative dimensions logo
+replace CD logo with file cdlogo.tif
+
+add "Wizard Ware" to intro sequence (TIF in wizware.tif)
+
+functional: 
+
+Add install file with option "Install to play from cd-rom" or
+ "install to play from harddisk" with window title "Wizard Ware"
+
+Allow play directly from cd-rom. Since it writes to disk for levels
+completed it should make a directory on harddrive where it writes 
+this or other neccessary info.
+
+If they install to the harddisk the game should not be able to run
+unless it finds a hidden file in a subdirectory on the cd-rom.
+Call this file anything you want. They are simply not to be able to
+play without the cd present in the cd-rom drive.
+a message " Please insert CD into CD-ROM drive to play - CD must be present!"
+should appear when CD is not found.
+
+2. a second set(sky + xmas) needs to be done as follows:
+
+cosmetic: 
+
+replace "skyroads" title with "trek" title.
+remove blue moon and creative dimensions logos
+including "distributed by creative dimensions" and any reference to "BLUEMOON SW"
+(leave programers names, credits)
+
+add to intro sequence, text under "trek" title:
+"By ROM-MAN TECHNOLOGIES"   (this is in romman.tif)
+
+functional:
+exactly the same as set1
+--------------------------------
+I know the notice is quite short and that you guys are more than 
+likely very busy but we need this stuff by the beginning of next 
+week if we want this deal.
+Right now it is as follows:
+
+1000 dollar advance for first 3000 copies they sell.
+25 cents royalty on each copy thereafter. 
+They are projecting 7000-10000 units per month for a
+period of 1- 2 years. If they can't meet 2500 units/month
+in sales they withdraw product and hand it back to us
+, you keep the advance+ any
+royalties to that point. I managed to have them accept 
+a non-exclusive in any case.(with much haggling).
+
+They are also interested on working cooperatively in
+getting stel -x ready for commercial market. More on
+that when they have sky up and running.
+
+Keep me posted on thoughts and timeframe.
+Best Regards,
+Per
+
+
+
+
+
+
+
+
+
+
+ 

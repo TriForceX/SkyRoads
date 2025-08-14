@@ -1,0 +1,9 @@
+copy ..\dashbrd.lzs
+copy ..\anim.lzs
+copy ..\cars.lzs
+copy ..\roads.lzs
+copy ..\trekdat.lzs
+copy ..\*.snd
+copy ..\*.dat
+copy ..\*.rec
+copy ..\setmenu.lzs

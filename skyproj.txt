@@ -1,0 +1,66 @@
+------------------------------------------------------------------------------
+   SKYROADS ][
+------------------------------------------------------------------------------
+1. VGA+EGA (VGA-s 256 vÑrviga)
+2. Muusika AdLib'iga [+efektid SoundBlasteriga] + PC Speaker
+3. Uued rajad
+4. Uus algus [animatsioon]
+5. Uus rajadisain:
+	a) uus sìiduk,
+	b) uus armatuurlaud,
+	c) erinevad pildid praeguse tÑhtkuju asemele
+6. Uus sìiduvÑline osa (praeguse hiscore tabeli asemele)
+7. Tekstid yhte kohta + rootsi tÑhed
+
+******************************************************************************
+plaadid: pìletav,aeglustav,kiirendav,libe,fuel,oxy
+telepordid?
+muud kujundid (kìrgemad/madalamad putkad, tÅnnid, pÅramiidid)
+
+//      0x0ABC
+//      A - element type:
+//          0 - plate
+//          1 - tunnel
+//          2 - wall
+//          3 - arch
+//          4 - dwall
+//          5 - darch
+//      B - roof col (def=0)
+//      C - plate col
+
+#define BRAKE_SLAB      2
+#define SLIPPERY_SLAB   8
+#define SUPPLIES_SLAB   9
+#define SPEED_SLAB      10
+#define FIRE_SLAB       12
+
+10h kast front
+11h      roof
+12h      right
+13h      left
+
+14h tunnel
+15h
+16h
+17h
+
+Data:
+
+mainmenu        64k
+trekdat         225k
+autod           54k
+background      64k
+vga_seg         64k
+
+4+8+2+25
+
+*****************************T e h a !****************************************
+Ahti:
+z-direction push
+
+Priit:
+Into the Suni picture tìsta
+Olex vinge, kui keyboardi buffri tÑissaamise vilinat ei tuleks
+sync with car...
+Menudes peaksid hiir/joy vìibolla kah mìikama..
+Olex vinge, kui muzakid kah feiduksid, mitte ei lìpeks/algaks jÑrsku

@@ -1,0 +1,1 @@
+pack_pic.exe dysin.ani 3 7 9
